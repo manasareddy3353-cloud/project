@@ -1,0 +1,53 @@
+*{
+    background-color: hsl(18, 74%, 30%);
+}
+/* element selectors */
+h1 {
+    color: blue;
+    font-size: 36px;
+    text-align: center;
+}
+p{
+    font-size: 18px;
+    color: black;
+    background-color: lightgrey;
+    text-align: justify;
+    padding: 10px;
+    margin: 10px;
+    line-height: 100px;
+}
+
+/* class selector */
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    font-size: 4em;
+    text-align: center;
+    border-radius: 50%;
+}
+.para{
+    font-size: 20px;
+    color: white;
+    background-color:white;
+    text-align: justify;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* id selector */
+#box1{
+    background-color: red;
+}
+#box2{
+    background-color: green;
+}
+#box3{
+    background-color: blue;
+}
+#box4{
+    background-color:purple;
+}
+#box5{
+    background-color: orange;
+}
